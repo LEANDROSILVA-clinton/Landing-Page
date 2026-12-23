@@ -15,7 +15,7 @@
 --topo:72px;
 }
 @media(max-width:640px) {
-    :root{--topo:96px;} /* phonemenu ocupa duas linhas*/
+    :root{--topo:96px;} 
 }
 
 /*base*/
