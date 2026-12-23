@@ -71,5 +71,3 @@ Para visualizar o projeto ,siga os passos descritos abaixo.
 Um Projeto web demonstrando a aplicação prática de conhecimentos em tecnologias web em serviço na resolução de uma necessidade comercial real , no caso uma abordagem e posicionamento profissional digital.
 
 Construção de interface ,além da inclusão de experiência do usuário ,facilidade de comunicação entre o empreendimento e seus potenciais clientes.
-
-
