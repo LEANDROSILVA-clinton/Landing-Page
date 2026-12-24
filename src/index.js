@@ -18,7 +18,7 @@ function openWhatsapp(telefone, mensagem = "Olá! Gostaria de solicitar um orcam
 
 document.getElementById("whatsapp-button").addEventListener("click", () => {
     openWhatsapp(
-        "31975638449",
+        "",// number
         "Olá! Gostaria de solicitar um orçamento."
     );
 });
