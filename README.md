@@ -1,9 +1,9 @@
-Landing Page voltado para empreendimentos do setor de beleza,mais precisamente ao subsetor de maquiagem e afins.
+# Landing Page voltado para empreendimentos do setor de beleza,mais precisamente ao subsetor de maquiagem e afins.
 A inspiração se deve ao negócio familiar (minha irmã) para se ter um posicionamento digital acentuado e uma melhor visualização, dessa forma capitalizando novos clientes.
 
 A landing page resolve principalmente o problema da falta de um posicionamento digital de serviços e empreendimentos, trazendo uma abordagem visual organizada e incisiva, dessa forma clientes ficaram cientes do que realmente se trata o empreendimento.
 
-Funcionalidades
+# Funcionalidades
 1.Efeito Parallax
 
 Implementação de um efeito visual de profundidade durante a navegação, proporcionando uma experiência visual mais dinâmica e imersiva.
@@ -18,7 +18,7 @@ Implementação de um mecanismo de direcionamento para o WhatsApp do comerciante
 
 A funcionalidade permite que o visitante entre em contato diretamente com o empreendimento, reduzindo etapas entre a visualização dos serviços e o início de uma possível negociação.
 
-Tecnologias utilizadas
+# Tecnologias utilizadas
 HTML5 - Estruturação dos elementos da página.
 
 CSS3 - Estilização, responsividade e efeitos visuais.
@@ -31,7 +31,7 @@ Visual Studio Code - Ambiente de desenvolvimento.
 
 Vercel - Hospedagem e publicação da aplicação.
 
-Requisitos
+# Requisitos
 Browser atualizado
 
 IDEs Atualizadas sendo da sua preferência
@@ -49,7 +49,7 @@ Por isso, para dispositivos que utilizam IOS recomendo a documentação oficial 
 
 *Valide o efeito nos principais navegadores e dispositivos antes da publicação de alguma hospedagem!
 
-Execusão e Instalação
+# Execusão e Instalação
 Para visualizar o projeto ,siga os passos descritos abaixo.
 
 CLONE O REPOSITÓRIO: example : git clone
@@ -58,7 +58,7 @@ ACESSE O DIRETORIO DO PROJETO: example : cd
 
 Execute a aplicação: Abra o arquivo index.html no navegador ou você pode usar o Live Server do próprio VSCODE para executar a página localmente.
 
-Considerações Finais
+# Considerações Finais
 Um Projeto web demonstrando a aplicação prática de conhecimentos em tecnologias web em serviço na resolução de uma necessidade comercial real , no caso uma abordagem e posicionamento profissional digital.
 
 Construção de interface ,além da inclusão de experiência do usuário ,facilidade de comunicação entre o empreendimento e seus potenciais clientes.
